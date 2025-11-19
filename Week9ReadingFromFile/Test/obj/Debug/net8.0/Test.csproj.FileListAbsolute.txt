@@ -1,0 +1,14 @@
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\bin\Debug\net8.0\Test.exe
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\bin\Debug\net8.0\Test.deps.json
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\bin\Debug\net8.0\Test.runtimeconfig.json
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\bin\Debug\net8.0\Test.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\bin\Debug\net8.0\Test.pdb
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.GeneratedMSBuildEditorConfig.editorconfig
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.AssemblyInfoInputs.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.AssemblyInfo.cs
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.csproj.CoreCompileInputs.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\refint\Test.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.pdb
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\Test.genruntimeconfig.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Test\obj\Debug\net8.0\ref\Test.dll

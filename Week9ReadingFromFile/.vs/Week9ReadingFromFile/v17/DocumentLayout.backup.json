@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "S:\\TTK\\Programming for beginners\\Week9\\Week9ReadingFromFile\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F62D2E8C-0981-422B-AE17-847E8A8950E3}|Week9ReadingFromFile\\Week9ReadingFromFile.csproj|s:\\ttk\\programming for beginners\\week9\\week9readingfromfile\\week9readingfromfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F62D2E8C-0981-422B-AE17-847E8A8950E3}|Week9ReadingFromFile\\Week9ReadingFromFile.csproj|solutionrelative:week9readingfromfile\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB36CFE8-E534-4F0C-89D7-E046ABB093B5}|Test\\Test.csproj|s:\\ttk\\programming for beginners\\week9\\week9readingfromfile\\test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FB36CFE8-E534-4F0C-89D7-E046ABB093B5}|Test\\Test.csproj|solutionrelative:test\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\TTK\\Programming for beginners\\Week9\\Week9ReadingFromFile\\Test\\Program.cs",
+              "RelativeDocumentMoniker": "Test\\Program.cs",
+              "ToolTip": "S:\\TTK\\Programming for beginners\\Week9\\Week9ReadingFromFile\\Test\\Program.cs",
+              "RelativeToolTip": "Test\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:47:41.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "S:\\TTK\\Programming for beginners\\Week9\\Week9ReadingFromFile\\Week9ReadingFromFile\\Program.cs",
+              "RelativeDocumentMoniker": "Week9ReadingFromFile\\Program.cs",
+              "ToolTip": "S:\\TTK\\Programming for beginners\\Week9\\Week9ReadingFromFile\\Week9ReadingFromFile\\Program.cs",
+              "RelativeToolTip": "Week9ReadingFromFile\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T13:21:19.915Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

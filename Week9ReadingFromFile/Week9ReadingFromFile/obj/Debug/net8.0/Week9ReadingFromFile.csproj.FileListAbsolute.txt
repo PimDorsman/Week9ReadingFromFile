@@ -1,0 +1,14 @@
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\bin\Debug\net8.0\Week9ReadingFromFile.exe
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\bin\Debug\net8.0\Week9ReadingFromFile.deps.json
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\bin\Debug\net8.0\Week9ReadingFromFile.runtimeconfig.json
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\bin\Debug\net8.0\Week9ReadingFromFile.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\bin\Debug\net8.0\Week9ReadingFromFile.pdb
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.GeneratedMSBuildEditorConfig.editorconfig
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.AssemblyInfoInputs.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.AssemblyInfo.cs
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.csproj.CoreCompileInputs.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\refint\Week9ReadingFromFile.dll
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.pdb
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\Week9ReadingFromFile.genruntimeconfig.cache
+S:\TTK\Programming for beginners\Week9\Week9ReadingFromFile\Week9ReadingFromFile\obj\Debug\net8.0\ref\Week9ReadingFromFile.dll
